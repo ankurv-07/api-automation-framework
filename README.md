@@ -5,6 +5,7 @@
 ![Cucumber](https://img.shields.io/badge/Cucumber-BDD-brightgreen)
 ![Allure](https://img.shields.io/badge/Allure-Reports-orange)
 ![CI](https://img.shields.io/badge/GitHub-Actions-blue)
+[![API Automation CI](https://github.com/ankurv-07/api-automation-framework/actions/workflows/test.yml/badge.svg)](https://github.com/ankurv-07/api-automation-framework/actions/workflows/test.yml)
 
 ---
 
