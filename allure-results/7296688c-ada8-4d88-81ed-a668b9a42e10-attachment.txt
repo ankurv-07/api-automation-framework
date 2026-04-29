@@ -1,0 +1,8 @@
+{
+  "data": {
+    "name": "Product_1777476024342",
+    "price": 5000,
+    "category": "Test",
+    "in_stock": true
+  }
+}

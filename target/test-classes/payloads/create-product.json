@@ -1,0 +1,8 @@
+{
+  "data": {
+    "name": "${name}",
+    "price": ${price},
+    "category": "${category}",
+    "in_stock": ${inStock}
+  }
+}

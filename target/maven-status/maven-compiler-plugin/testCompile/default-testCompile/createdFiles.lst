@@ -1,0 +1,6 @@
+stepdefs/KafkaSteps.class
+runners/TestRunner.class
+hooks/Hooks.class
+contract/ProductPactTest.class
+stepdefs/ProductSteps.class
+stepdefs/UserSteps.class

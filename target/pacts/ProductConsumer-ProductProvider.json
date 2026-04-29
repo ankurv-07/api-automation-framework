@@ -1,0 +1,38 @@
+{
+  "consumer": {
+    "name": "ProductConsumer"
+  },
+  "interactions": [
+    {
+      "description": "get products request",
+      "providerStates": [
+        {
+          "name": "products exist"
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "path": "/api/collections/products/records"
+      },
+      "response": {
+        "body": {
+          "data": [
+
+          ]
+        },
+        "status": 200
+      }
+    }
+  ],
+  "metadata": {
+    "pact-jvm": {
+      "version": "4.6.10"
+    },
+    "pactSpecification": {
+      "version": "3.0.0"
+    }
+  },
+  "provider": {
+    "name": "ProductProvider"
+  }
+}

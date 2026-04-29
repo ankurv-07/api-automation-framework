@@ -1,0 +1,8 @@
+{
+    "data": {
+        "name": "Updated Product",
+        "price": 9999,
+        "category": "Updated",
+        "in_stock": true
+    }
+}
